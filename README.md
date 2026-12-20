@@ -286,6 +286,17 @@ NeuroMesh is not just an alert screen. It is a complete command intelligence sta
 
 This creates a usable bridge between raw disaster telemetry and real-world rescue decisions.
 
+
+## 14) Team and Credits
+
+NeuroMesh was built by team **I03** at **HackToFuture 4** (SJEC), 15–17 April 2026:
+
+- **Mohammed Shakeeb** ([@sxhaakee](https://github.com/sxhaakee))
+- **Muhammad Haashid** ([@haashid](https://github.com/haashid))
+- **Jeethan Roche** ([@roche-jeethan](https://github.com/roche-jeethan))
+
+The original team repository is [haashid/hacktofuture4-I03](https://github.com/haashid/hacktofuture4-I03). This copy keeps its full commit history.
+
 ---
 
 <div align="center">
