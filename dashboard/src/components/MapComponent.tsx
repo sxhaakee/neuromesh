@@ -50,7 +50,7 @@ export default function MapComponent({ nodes, activeNodeId, onNodeClick }: MapCo
       >
         <TileLayer
           attribution='&copy; <a href="https://stadiamaps.com/">Stadia Maps</a>, &copy; <a href="https://openmaptiles.org/">OpenMapTiles</a> &copy; <a href="http://openstreetmap.org">OpenStreetMap</a> contributors'
-          url="https://tiles.stadiamaps.com/tiles/alidade_smooth_dark/{z}/{x}/{y}{r}.png?api_key=9efec34f-bb10-4719-b002-c15d7ba74f82"
+          url={`https://tiles.stadiamaps.com/tiles/alidade_smooth_dark/{z}/{x}/{y}{r}.png${process.env.NEXT_PUBLIC_STADIA_API_KEY ? `?api_key=${process.env.NEXT_PUBLIC_STADIA_API_KEY}` : ""}`}
         />
         
         {nodes.map((node) => (

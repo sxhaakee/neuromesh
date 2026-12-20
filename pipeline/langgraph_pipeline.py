@@ -11,7 +11,7 @@ from predict.predict_survivor import predict_survivor
 from predict.predict_validator import predict_validator
 
 # Setup Mistral
-client = Mistral(api_key="H2z0gd6ieaMgUAAByONNnDtnmwLtonuW")
+client = Mistral(api_key=os.environ["MISTRAL_API_KEY"])
 
 def run_all_models(raw_sensor_data):
     """

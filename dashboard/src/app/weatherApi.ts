@@ -1,23 +1,18 @@
+// Weather calls go through the server route /api/weather, which holds the
+// OpenWeather key in OPENWEATHER_API_KEY, so the key never reaches the browser.
 export async function getLocalWeather(lat: number, lng: number) {
-  const API_KEY = '6311d9af91289e9cbf78c0226c26d116';
   try {
-    const res = await fetch(`https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lng}&units=metric&appid=${API_KEY}`);
-    const data = await res.json();
-    return data;
+    const res = await fetch(`/api/weather?type=weather&lat=${lat}&lng=${lng}`);
+    return await res.json();
   } catch (error) {
     return null;
   }
 }
 
 export async function getFloodRisk(lat: number, lng: number) {
-  const API_KEY = '5a3065934a0eee350c66e4de29bf0143';
   try {
-    // OpenWeather Flood API (Risk API)
-    // Note: If using the basic weather API without a dedicated flood subscription, it might reject. 
-    // We'll wrap in try-catch and handle fallback.
-    const res = await fetch(`https://api.openweathermap.org/data/2.5/forecast?lat=${lat}&lon=${lng}&appid=${API_KEY}`);
-    const data = await res.json();
-    return data;
+    const res = await fetch(`/api/weather?type=forecast&lat=${lat}&lng=${lng}`);
+    return await res.json();
   } catch (error) {
     return null;
   }

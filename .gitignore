@@ -56,3 +56,8 @@ yarn-error.log*
 # IDEs
 .vscode/
 .idea/
+
+# Secrets
+secrets.h
+.env.*
+!.env.example

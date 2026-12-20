@@ -8,15 +8,9 @@
 #include "addons/TokenHelper.h"
 #include "addons/RTDBHelper.h"
 
-// WiFi
-#define WIFI_SSID "Motorola"
-#define WIFI_PASSWORD "1234567890"
-
-// Firebase
-#define API_KEY "AIzaSyCnvkqxTZ4LaDkCkI7dc8BvKcZx4usRgoc"
-#define DATABASE_URL "https://hack2future-79802-default-rtdb.firebaseio.com/"
-#define USER_EMAIL "snvineeth10@gmail.com"
-#define USER_PASSWORD "12345678"
+// WiFi + Firebase credentials live in secrets.h (not committed).
+// Copy secrets.example.h to secrets.h and fill in your own values.
+#include "secrets.h"
 
 // Firebase objects
 FirebaseData fbdo;
